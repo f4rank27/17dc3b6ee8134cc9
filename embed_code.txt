@@ -1,0 +1,10 @@
+Video URL:
+https://f4rank27.github.io/player/?list=https://raw.githubusercontent.com/f4rank27/17dc3b6ee8134cc9/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://f4rank27.github.io/player/?list=https://raw.githubusercontent.com/f4rank27/17dc3b6ee8134cc9/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.dizzyhost.tech/subtitles/95fbb23a9b967b2ff0cd08b8fe14d497.ass
+  - eng (SDH): https://user-images.dizzyhost.tech/subtitles/36dac3657bd5506165c3be259b30c133.ass
+  - hin (Latin (Forced)): https://user-images.dizzyhost.tech/subtitles/195573a8503d78fd93c61f437359590b.ass
